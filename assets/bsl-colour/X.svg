@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · X</title>
+<desc id="description">Cross your index fingers with the dominant finger in front.</desc>
+<metadata>SignMyWord · BSL X · Adapted from BSL letter X by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_X.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(261 55) scale(-1 1) rotate(20) scale(1.04)">
+<path  d="M207 103 Q195 92 186 75 Q178 59 159 52 Q145 41 131 43 Q122 34 107 35 L61 15 Q44 7 21 0 C0 -6 -7 15 10 24 L78 59 Q66 62 66 74 Q65 85 76 92 Q69 104 78 112 Q72 122 83 133 L105 152 Q117 161 143 162 L171 184 Q207 166 229 124Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M7 15 Q31 23 51 35 L89 54 L80 62 Q68 67 71 78 Q73 83 82 88 Q78 100 86 108 Q81 119 92 127 Q114 149 144 148 L189 171 L171 182 L144 160 Q121 161 106 150 L85 132 Q75 122 81 112 Q71 100 79 92 Q56 71 83 59 L11 22Z M84 77 Q103 87 119 76 Q114 89 95 89Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M25 6 Q60 15 103 38 Q66 28 25 6 M125 53 Q153 50 175 78 L196 103 Q165 76 125 53 M110 104 Q143 86 155 105 Q133 98 110 104"/>
+<path fill="none" stroke-width="2.8" d="M78 59 L107 71 M76 92 Q92 106 112 97 M78 112 Q92 125 105 124 M92 128 Q99 135 108 136 M87 66 Q82 80 97 84 L111 86"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M44 19 L41 27 M68 31 Q64 34 64 39 M110 43 L108 51 M130 51 L129 57 M155 60 L152 67 M166 117 Q163 131 151 136"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M9 8 Q11 3 18 5 L29 9 Q33 13 27 18 L12 13 Q8 12 9 8Z M93 70 L105 75 Q109 78 104 82 L94 80 Q90 78 93 70Z"/>
+</g>
+<g id="dominant" transform="translate(163 55) rotate(20) scale(1.04)">
+<path  d="M207 103 Q195 92 186 75 Q178 59 159 52 Q145 41 131 43 Q122 34 107 35 L61 15 Q44 7 21 0 C0 -6 -7 15 10 24 L78 59 Q66 62 66 74 Q65 85 76 92 Q69 104 78 112 Q72 122 83 133 L105 152 Q117 161 143 162 L171 184 Q207 166 229 124Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M7 15 Q31 23 51 35 L89 54 L80 62 Q68 67 71 78 Q73 83 82 88 Q78 100 86 108 Q81 119 92 127 Q114 149 144 148 L189 171 L171 182 L144 160 Q121 161 106 150 L85 132 Q75 122 81 112 Q71 100 79 92 Q56 71 83 59 L11 22Z M84 77 Q103 87 119 76 Q114 89 95 89Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M25 6 Q60 15 103 38 Q66 28 25 6 M125 53 Q153 50 175 78 L196 103 Q165 76 125 53 M110 104 Q143 86 155 105 Q133 98 110 104"/>
+<path fill="none" stroke-width="2.8" d="M78 59 L107 71 M76 92 Q92 106 112 97 M78 112 Q92 125 105 124 M92 128 Q99 135 108 136 M87 66 Q82 80 97 84 L111 86"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M44 19 L41 27 M68 31 Q64 34 64 39 M110 43 L108 51 M130 51 L129 57 M155 60 L152 67 M166 117 Q163 131 151 136"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M9 8 Q11 3 18 5 L29 9 Q33 13 27 18 L12 13 Q8 12 9 8Z M93 70 L105 75 Q109 78 104 82 L94 80 Q90 78 93 70Z"/>
+</g>
+<g id="contact" fill="none"><circle cx="210" cy="105" r="17" stroke="white" stroke-width="8"/><circle cx="210" cy="105" r="17" stroke="#095ccf" stroke-width="4"/></g>
+</g>
+</svg>

@@ -1,111 +1,113 @@
 (() => {
   'use strict';
-  const letters = [...'ABHJO'];
-  const tones = [
-    ['Light', '#ffdbb4'], ['Medium light', '#f5bc89'], ['Medium', '#e9a173'],
-    ['Medium dark', '#b97249'], ['Dark', '#794733'], ['Black and white', '#ffffff']
-  ];
+  const {prefs,tones,save,link,vector,blob,path,source,show} = SignHands;
+  const lang = new URLSearchParams(location.search).get('lang') === 'asl' ? 'asl' : 'bsl';
+  const code = lang.toUpperCase();
+  const letters = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
   const byId = id => document.getElementById(id);
-  const name = 'signmyword.bslPreview.v1';
-  const artworks = new Map();
-  const thumbs = new Map();
   const left = byId('left'), markers = byId('markers'), compare = byId('compare');
-  let tone = 2;
-  try {
-    const prefs = JSON.parse(localStorage.getItem(name) || '{}');
-    if (Number.isInteger(prefs.tone) && tones[prefs.tone]) tone = prefs.tone;
-    left.checked = prefs.left === true;
-    markers.checked = prefs.markers !== false;
-  } catch { /* Private browsing can disable storage. */ }
-
-  function selected() {
-    const id = location.hash.slice(1).toUpperCase();
-    return letters.includes(id) ? id : 'A';
-  }
+  left.checked = prefs.left;
+  markers.checked = prefs.markers;
+  markers.parentElement.hidden = lang !== 'bsl';
+  byId('alphabet').textContent = code + ' alphabet';
+  byId('alphabet').href = './' + lang + '-fingerspelling.html';
+  document.title = code + ' hands in colour · SignMyWord';
+  document.querySelector('h1').textContent = code + ' hands in colour';
+  byId('instruction').textContent = 'Loading drawing…';
+  if (lang === 'asl') byId('credits').innerHTML = 'Adapted from <a id="source">wpclipart.com via Wikimedia Commons</a> with new colour, shading and movement arrows.';
+  const selected = () => letters.includes(location.hash.slice(1).toUpperCase()) ? location.hash.slice(1).toUpperCase() : 'A';
   function choice(parent, label, callback) {
     const button = document.createElement('button');
-    button.setAttribute('aria-label', label);
-    button.addEventListener('click', callback);
+    button.setAttribute('aria-label',label);
+    button.onclick = callback;
     document.querySelector(parent).append(button);
     return button;
   }
-  for (const letter of letters) {
-    const button = choice('nav', 'Letter ' + letter, () => { location.hash = letter; });
+  const thumbnails = letters.map(letter => {
+    const button = choice('nav','Letter '+letter,()=>{location.hash = letter;});
     const thumb = new Image();
     thumb.alt = '';
-    thumb.src = './assets/bsl-colour/' + letter + '.svg';
-    button.append(thumb, letter);
-    thumbs.set(letter, thumb);
-  }
-  const buttons = tones.map(([label, hex], i) => {
-    const button = choice('.swatches', label, () => { tone = i; update(); });
-    button.style.setProperty('--tone', i === 5 ? 'linear-gradient(135deg,#fff 50%,#132540 50%)' : hex);
-    button.title = label;
+    button.append(thumb,letter);
+    return thumb;
+  });
+  const swatches = tones.map(([name,colour],i) => {
+    const button = choice('.swatches',name,()=>{ prefs.tone=i; change(); });
+    button.style.setProperty('--tone', i === 5 ? 'linear-gradient(135deg,#fff 50%,#132540 50%)' : colour);
+    button.title = name;
     return button;
   });
-  function customise(original, fullscreen = false) {
-    const svg = original.cloneNode(true);
-    if (fullscreen) {
-      svg.setAttribute('width', '100%');
-      svg.setAttribute('height', '100%');
-    }
-    const hands = svg.querySelector('#hands');
-    hands.setAttribute('fill', tones[tone][1]);
-    if (left.checked) hands.setAttribute('transform', 'translate(420 0) scale(-1 1)');
-    if (!markers.checked) svg.querySelector('#contact')?.remove();
-    if (tone === 5) {
-      hands.setAttribute('stroke', 'black');
-      svg.querySelectorAll('[opacity],[fill-opacity]').forEach(path => {
-        if (path.getAttribute('stroke') === 'none') path.remove();
-        else path.removeAttribute('opacity');
-      });
-      svg.querySelectorAll('[stroke="#095ccf"]').forEach(path => path.setAttribute('stroke', 'black'));
-    }
-    const text = new XMLSerializer().serializeToString(svg);
-    return URL.createObjectURL(new Blob([text], {type: 'image/svg+xml'}));
+  let revision = 0;
+  function change() {
+    prefs.left = left.checked;
+    prefs.markers = markers.checked;
+    save();
+    refresh();
   }
-  function update() {
+  function refresh() {
+    swatches.forEach((button,i) => button.setAttribute('aria-pressed',i===prefs.tone));
+    byId('toneName').textContent = ' · ' + tones[prefs.tone][0];
+    thumbnails.forEach((img,i) => show(img,lang,letters[i]));
+    render();
+  }
+  async function render() {
+    const now = ++revision;
     const letter = selected();
-    try {
-      localStorage.setItem(name, JSON.stringify({tone, left:left.checked, markers:markers.checked}));
-    } catch { /* The current preview still works. */ }
-    byId('toneName').textContent = ' · ' + tones[tone][0];
-    buttons.forEach((button,i) => button.setAttribute('aria-pressed', i === tone));
-    for (const [id, thumb] of thumbs) {
-      thumb.parentElement.setAttribute('aria-pressed', letter === id);
-      if (!artworks.has(id)) continue;
-      if (thumb.src.startsWith('blob:')) URL.revokeObjectURL(thumb.src);
-      thumb.src = customise(artworks.get(id));
-    }
+    const download = byId('download'), large = byId('large');
+    const other = lang === 'bsl' ? 'asl' : 'bsl';
+    byId('switch').textContent = 'View in ' + other.toUpperCase();
+    byId('switch').href = SignHands.studio(other,letter);
+    byId('alphabet').href = link(new URL('./'+lang+'-fingerspelling.html',location.href)).href;
+    thumbnails.forEach((img,i) => {
+      const active = letters[i] === letter;
+      img.parentElement.setAttribute('aria-pressed',active);
+      if (active) {
+        const nav = document.querySelector('nav');
+        nav.scrollLeft = img.parentElement.offsetLeft - (nav.clientWidth-img.parentElement.offsetWidth)/2;
+      }
+    });
     byId('letter').textContent = 'Letter ' + letter;
-    byId('instruction').textContent = artworks.get(letter)?.querySelector('desc').textContent ||
-      'The colour options are unavailable for this letter. Reload the page to try again.';
-    const url = thumbs.get(letter).src;
-    byId('drawing').src = byId('download').href = url;
-    const large = byId('large');
-    if (large.href.startsWith('blob:')) URL.revokeObjectURL(large.href);
-    large.href = artworks.has(letter) ? customise(artworks.get(letter), true) : url;
-    byId('drawing').alt = 'BSL ' + letter + (left.checked ? ', left-handed' : ', right-handed');
-    byId('download').download = 'SignMyWord-BSL-' + letter + (left.checked ? '-left' : '') + '.svg';
-    byId('source').href = 'https://commons.wikimedia.org/wiki/File:BSL_letter_' + letter + '.svg';
-    byId('feedback').href = 'mailto:guyorlov@gmail.com?subject=' + encodeURIComponent('BSL preview feedback · ' + letter);
+    byId('source').href = source(lang,letter);
+    byId('feedback').href = 'mailto:guyorlov@gmail.com?subject=' + encodeURIComponent(code+' fingerspelling feedback · '+letter);
     byId('before').hidden = byId('after').hidden = !compare.checked;
-    document.querySelector('.panel').classList.toggle('compare', compare.checked);
+    document.querySelector('.panel').classList.toggle('compare',compare.checked);
     if (compare.checked) {
       const classic = byId('classic');
-      classic.src = './assets/bsl/' + letter + '.svg';
-      classic.alt = 'Original BSL ' + letter;
-      classic.style.transform = 'scale(' + (left.checked ? '-1.14' : '1.14') + ',1.14)';
+      classic.src = path(lang,letter,true);
+      classic.alt = 'Original '+code+' '+letter;
+      classic.style.transform = prefs.left ? 'scaleX(-1)' : '';
+    }
+    for (const a of [large,download]) {
+      if (a.href.startsWith('blob:')) URL.revokeObjectURL(a.href);
+      a.removeAttribute('href');
+    }
+    const drawing = byId('drawing');
+    drawing.alt = code+' '+letter+(prefs.left ? ', left-handed' : ', right-handed');
+    drawing.removeAttribute('src');
+    byId('instruction').textContent = 'Loading drawing…';
+    try {
+      const svg = await vector(lang,letter);
+      if (revision !== now) return;
+      byId('instruction').textContent = svg.querySelector('desc').textContent;
+      drawing.src = download.href = URL.createObjectURL(blob(svg));
+      download.download = 'SignMyWord-'+code+'-'+letter+(prefs.left ? '-left' : '')+'.svg';
+      svg.setAttribute('width','100%');
+      svg.setAttribute('height','100%');
+      large.href = URL.createObjectURL(blob(svg));
+    } catch {
+      if (revision !== now) return;
+      byId('instruction').textContent = 'Showing the original. Reload to try the colour drawing again.';
+      drawing.src = path(lang,letter,true);
     }
   }
-  async function load(letter) {
-    const response = await fetch('./assets/bsl-colour/' + letter + '.svg');
-    if (!response.ok) throw new Error('Missing SVG');
-    const doc = new DOMParser().parseFromString(await response.text(), 'image/svg+xml');
-    if (!doc.querySelector('svg #hands') || !doc.querySelector('desc')) throw new Error('Invalid SVG');
-    artworks.set(letter, doc.documentElement);
-  }
-  window.addEventListener('hashchange', update);
-  [compare, markers, left].forEach(box => box.addEventListener('change', update));
-  Promise.allSettled(letters.map(load)).then(update);
+  window.addEventListener('hashchange',render);
+  byId('reset').onclick = () => {
+    SignHands.reset();
+    left.checked = prefs.left;
+    markers.checked = prefs.markers;
+    compare.checked = false;
+    refresh();
+  };
+  compare.onchange = render;
+  left.onchange = markers.onchange = change;
+  refresh();
 })();

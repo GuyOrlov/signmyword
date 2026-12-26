@@ -83,12 +83,20 @@ h2{font-size:22px}
 .bottom{padding:10px 16px;font-size:15px}
 figure img{max-height:245px}
 }
+
+nav{overflow-x:auto;position:relative;scroll-snap-type:x proximity;padding-bottom:6px}
+nav button{flex:0 0 132px;scroll-snap-align:center}
+nav button:focus-visible{outline-offset:-4px}
+#switch{font-size:16px;display:inline-block;margin-left:8px}
+#download:not([href]){opacity:.55;pointer-events:none}
+@media(max-width:560px){nav button{flex-basis:62px}nav{scrollbar-width:thin}}
+#reset{padding:7px 10px;font-size:15px;color:#095ccf}
 </style>
 </head>
 <body>
-<header><div class="bar"><a href="./" class="brand"><span>Sign</span>MyWord</a><a href="./bsl-fingerspelling.html">BSL alphabet</a></div></header>
+<header><div class="bar"><a href="./" class="brand"><span>Sign</span>MyWord</a><a id="alphabet" href="./bsl-fingerspelling.html">BSL alphabet</a></div></header>
 <main>
-<div class="intro"><h1>BSL hands in colour</h1><p>Preview five new drawings. Choose a letter to see how the hands meet and move.</p></div>
+<div class="intro"><h1>BSL hands in colour</h1><p>Scroll through A–Z and select a letter to see how to form it. <a id="switch" href="?lang=asl">View in ASL</a></p></div>
 <nav aria-label="Choose a letter"></nav>
 <section class="panel" aria-labelledby="letter">
 <div class="content">
@@ -103,6 +111,7 @@ figure img{max-height:245px}
 <div class="options">
 <label class="choice"><input type="checkbox" id="left">Left-handed</label>
 <label class="choice"><input type="checkbox" id="markers" checked>Contact circles</label>
+<button type="button" id="reset" aria-label="Reset hand settings">Reset</button>
 </div>
 <a class="action" id="download" href="./assets/bsl-colour/A.svg" download="BSL-A.svg">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3V15 M6 10L12 16L18 10 M4 17V21H20V17"/></svg>Download SVG</a>
@@ -110,10 +119,11 @@ figure img{max-height:245px}
 </div>
 <div class="bottom row"><label class="choice"><input type="checkbox" id="compare">Compare with original</label><a id="large" href="./assets/bsl-colour/A.svg" target="_blank" rel="noopener">Open full size <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13"/></svg></a></div>
 </section>
-<footer>These drawings are awaiting BSL review. <a id="feedback" href="mailto:guyorlov@gmail.com">Send feedback</a><br>
-Adapted from <a id="source" href="https://commons.wikimedia.org/wiki/File:BSL_letter_A.svg">Coloringbuddymike’s BSL illustrations</a> with new outlines, colour and visual cues. Shared under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</footer>
+<footer>Spotted a handshape to improve? <a id="feedback" href="mailto:guyorlov@gmail.com">Send feedback</a><br>
+<span id="credits">Adapted from <a id="source" href="https://commons.wikimedia.org/wiki/File:BSL_letter_A.svg">Coloringbuddymike’s BSL illustrations</a> with new outlines, colour and visual cues. Shared under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</span></footer>
 <noscript>Enable JavaScript to change the drawing and download your selected version.</noscript>
 </main>
-<script src="./bsl-colour.js"></script>
+<script src="./hands.js?v=1"></script>
+<script src="./bsl-colour.js?v=2"></script>
 </body>
 </html>

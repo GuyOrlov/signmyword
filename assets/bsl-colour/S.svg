@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · S</title>
+<desc id="description">Interlock your two little fingers. Keep the other fingers curled into fists.</desc>
+<metadata>SignMyWord · BSL S · Adapted from BSL letter S by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_S.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(0 0) rotate(0) scale(1)">
+<path  d="M24 225 L56 191 Q53 162 70 145 Q65 123 90 116 Q93 97 116 102 Q122 82 145 90 L175 106 Q191 116 185 146 L207 127 Q222 114 241 128 L256 145 Q263 157 250 165 Q238 171 224 150 L194 186 Q181 208 146 224 L104 279 Q57 269 24 225Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M28 226 L62 210 Q88 233 128 216 L181 190 L143 223 L103 276 Q59 266 28 226 M181 160 L213 127 L217 132Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M124 100 Q137 85 172 111 L153 111Z M66 166 Q95 171 96 197Z"/>
+<path fill="none" stroke-width="2.8" d="M70 145 L109 155 Q129 167 142 150 Q155 159 171 144 L185 146 M90 116 L126 131 L142 150 M116 102 L156 119 L171 144 M75 151 Q93 123 121 138 L149 151 Q163 169 144 176 L115 168 Q118 187 98 196"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M131 151 L147 157 Q158 168 145 171 L129 166Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M92 129 L87 138 M110 112 L106 119 M148 102 L144 110 M189 162 L197 171"/>
+</g>
+<g id="dominant" transform="translate(0 0) rotate(0) scale(1)">
+<path  d="M401 225 L359 187 Q360 165 339 152 Q341 131 319 129 Q313 110 292 116 Q288 97 268 99 L244 111 L218 119 Q209 124 210 140 L213 164 Q213 177 227 177 C240 176 241 161 236 145 L253 141 Q265 173 279 206 Q293 229 321 239 L339 287 Q386 269 401 225Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M397 225 L357 195 Q326 214 293 188 L282 205 Q297 229 324 238 L340 284 Q382 266 397 225 M212 141 Q225 165 237 150 Q240 175 225 175 Q211 173 212 141Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M264 110 Q277 99 286 117 L291 147Z"/>
+<path fill="none" stroke-width="2.8" d="M253 141 Q255 123 268 119 M292 116 L304 151 M319 129 L329 157 M339 152 L345 172 M288 210 Q275 202 279 190 L284 188"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M217 156 L231 154 L232 169 Q219 178 217 166Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M221 134 L228 134 M315 200 L327 193"/>
+</g>
+<g id="contact" fill="none"><circle cx="224" cy="141" r="17" stroke="white" stroke-width="8"/><circle cx="224" cy="141" r="17" stroke="#095ccf" stroke-width="4"/></g>
+</g>
+</svg>

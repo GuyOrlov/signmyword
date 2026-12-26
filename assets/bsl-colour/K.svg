@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · K</title>
+<desc id="description">Bend one index finger into a hook. Touch its middle knuckle to the middle of the other upright index finger.</desc>
+<metadata>SignMyWord · BSL K · Adapted from BSL letter K by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_K.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(0 0) rotate(0) scale(1)">
+<path  d="M47 286 L65 236 Q51 178 78 153 L94 145 L101 50 C102 22 134 23 133 50 L132 153 Q160 146 166 168 Q188 173 181 196 Q187 214 164 234 L142 259 L132 303 Q85 306 47 286Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M50 285 L68 237 Q59 190 70 172 L83 212 Q90 250 127 246 L163 232 L139 258 L130 301 Q77 301 50 285 M104 49 L111 141 L97 149Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M114 39 Q128 33 126 53 L122 119Z"/>
+<path fill="none" stroke-width="2.8" d="M94 145 Q90 172 106 190 L127 201 Q140 202 142 189 Q144 176 125 170 L120 151 M132 153 Q111 155 125 170 M166 168 Q133 158 143 181 L163 193 Q171 197 181 190 M107 190 Q93 186 91 203 L103 221 Q109 230 125 222 L145 201 Q161 196 164 193"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M120 182 Q128 176 138 186 L134 195 L121 190Z M147 173 L159 175 L157 185 L147 181Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M110 72 L125 73 M108 107 L124 108 M76 175 L81 194 M83 253 Q107 262 118 257"/>
+</g>
+<g id="dominant" transform="translate(125 63) rotate(-4) scale(1.09)">
+<path  d="M250 96 L213 69 Q174 32 142 25 L69 0 Q49 -4 31 9 L5 33 Q-4 41 1 55 L18 99 C27 116 48 109 46 90 L38 59 L60 43 L95 61 Q81 70 87 87 Q75 96 84 110 Q83 124 101 136 Q125 151 170 152 L201 176 Q239 148 250 96Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M5 44 L29 91 Q35 100 43 93 Q43 111 20 99 L2 55Z M85 98 Q103 132 175 137 L215 164 L201 173 L169 150 Q124 151 101 134 Q83 121 85 98 M42 50 L59 35 L111 58 L95 61 L60 43 L38 59Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M15 32 L43 10 Q53 3 67 9 L110 27 L57 17Z"/>
+<path fill="none" stroke-width="2.8" d="M95 61 L128 78 M87 87 L110 99 Q120 106 132 94 M84 110 Q112 132 121 120 M41 76 L54 70 Q68 61 83 72 L86 80 M45 98 Q64 107 81 98"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M26 83 L37 80 L41 97 Q36 104 30 99Z M95 73 L110 78 L104 88 L92 83Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M14 49 L28 44 M45 16 L49 26 M169 61 L163 70"/>
+</g>
+<g id="contact" fill="none"><circle cx="132" cy="109" r="17" stroke="white" stroke-width="8"/><circle cx="132" cy="109" r="17" stroke="#095ccf" stroke-width="4"/></g>
+</g>
+</svg>

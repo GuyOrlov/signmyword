@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · F</title>
+<desc id="description">Cross two fingers over the other pair. Keep the index and middle fingers of each hand together.</desc>
+<metadata>SignMyWord · BSL F · Adapted from BSL letter F by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_F.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(262 81) scale(-1 1) rotate(10) scale(.9)">
+<path  d="M274 100 L236 75 Q198 35 171 34 Q159 25 144 28 L57 -10 C42 -17 30 -9 33 6 L21 0 C7 -7 -7 14 10 26 L96 80 Q87 94 97 104 Q88 112 99 124 Q123 152 184 151 L228 174 Q258 145 274 100Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M95 86 Q130 134 183 137 L238 159 L227 172 L184 149 Q121 149 100 122 Q92 113 101 104 Q92 96 95 86 M202 56 Q167 36 147 37 L134 26 Q151 27 170 36Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M146 54 Q180 47 214 90 Q178 66 146 54"/>
+<path fill="none" stroke-width="2.8" d="M33 6 L136 59 M97 104 Q108 118 126 118 M96 83 L120 99"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M40 -5 L56 -1 L53 8 L39 2Z M7 7 Q11 2 25 8 L22 17 L8 13Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M62 32 L59 39 M88 43 L84 51 M175 54 L169 61 M224 91 L215 101"/>
+</g>
+<g id="dominant" transform="translate(153 59) rotate(22) scale(0.93)">
+<path  d="M274 100 L236 75 Q198 35 171 34 Q159 25 144 28 L57 -10 C42 -17 30 -9 33 6 L21 0 C7 -7 -7 14 10 26 L96 80 Q87 94 97 104 Q88 112 99 124 Q123 152 184 151 L228 174 Q258 145 274 100Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M95 86 Q130 134 183 137 L238 159 L227 172 L184 149 Q121 149 100 122 Q92 113 101 104 Q92 96 95 86 M202 56 Q167 36 147 37 L134 26 Q151 27 170 36Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M146 54 Q180 47 214 90 Q178 66 146 54"/>
+<path fill="none" stroke-width="2.8" d="M33 6 L136 59 M97 104 Q108 118 126 118 M96 83 L120 99"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M40 -5 L56 -1 L53 8 L39 2Z M7 7 Q11 2 25 8 L22 17 L8 13Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M62 32 L59 39 M88 43 L84 51 M175 54 L169 61 M224 91 L215 101"/>
+</g>
+<g id="contact" fill="none"><circle cx="206" cy="115" r="17" stroke="white" stroke-width="8"/><circle cx="206" cy="115" r="17" stroke="#095ccf" stroke-width="4"/></g>
+</g>
+</svg>

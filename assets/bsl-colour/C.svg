@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · C</title>
+<desc id="description">Curve your index finger and thumb apart to form a C. Curl the remaining fingers in.</desc>
+<metadata>SignMyWord · BSL C · Adapted from BSL letter C by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_C.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="dominant" transform="translate(79 36) rotate(0) scale(1.14)">
+<path  d="M224 154 Q201 133 196 106 Q185 66 158 48 L112 12 Q100 4 80 3 L22 0 C0 -1 -6 25 15 30 L78 38 L108 66 Q85 67 82 90 Q75 99 83 111 Q89 120 106 125 L81 144 L24 142 C0 140 -9 166 14 173 L87 185 Q108 188 123 183 Q143 182 174 219 Q211 199 224 154Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M8 160 L82 174 Q113 178 132 164 Q179 170 199 198 L174 216 Q144 179 124 181 Q102 187 86 183 L14 171Z M9 20 L82 28 L115 63 L107 66 L77 40 L14 28Z M85 92 Q101 108 133 94 L111 125 Q81 118 85 92"/>
+<path fill="white" opacity=".28" stroke="none" d="M26 5 L95 10 Q110 13 135 40 L91 20Z M26 149 L83 149 L57 157Z"/>
+<path fill="none" stroke-width="2.8" d="M108 66 L128 82 Q143 95 130 110 L106 125 M82 90 Q98 74 117 100 Q124 115 102 120 M104 129 Q123 133 139 126"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M10 9 L29 9 L27 22 L10 20Z M14 152 L30 151 L29 164 L12 163Z M93 95 L104 98 L100 109 L89 104Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M54 10 L53 21 M57 150 L55 162 M151 100 Q164 104 166 123"/>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · Z</title>
+<desc id="description">Hold one hand upright on its edge. Bend the fingers of your other hand at a right angle and touch the upright palm.</desc>
+<metadata>SignMyWord · BSL Z · Adapted from BSL letter Z by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_Z.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(0 0) rotate(0) scale(1)">
+<path  d="M60 277 L85 206 Q79 159 108 124 L121 47 Q125 30 133 31 Q140 8 152 16 Q166 10 171 29 L179 140 Q187 173 175 211 L141 304 Q93 302 60 277Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M64 276 L96 198 L100 157 L110 130 L114 198 L90 284 L144 286 L140 302 Q87 298 64 276"/>
+<path fill="none" stroke-width="2.8" d="M133 31 L126 127 M152 16 L151 111 M100 179 L134 108 Q147 85 156 106 Q164 119 136 169"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M131 68 L143 68 M157 61 L166 61 M157 93 L170 93 M110 237 L134 245"/>
+</g>
+<g id="dominant" transform="translate(0 0) rotate(0) scale(1)">
+<path  d="M165 116 L263 100 Q283 97 298 106 L364 139 Q380 147 384 169 L407 275 Q372 299 328 300 L313 214 L275 176 L240 181 Q209 196 201 185 Q193 175 210 162 L172 161 Q158 160 160 148 Q147 144 153 132 Q148 120 165 116Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M163 151 L236 150 L211 160 L170 159Z M207 182 L278 160 Q295 174 327 206 L348 295 L330 298 L315 212 L276 173 L240 179 L212 186Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M172 120 L279 104 L323 126 L276 114Z"/>
+<path fill="none" stroke-width="2.8" d="M153 132 L268 119 M160 148 L266 136 M210 162 L243 150 L278 150 M311 153 L336 167"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M160 123 L178 121 L179 128 L160 129Z M162 137 L179 136 L178 144 L162 144Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M220 116 L221 122 M222 131 L224 138 M302 125 L298 137"/>
+</g>
+<g id="contact" fill="none"><circle cx="164" cy="138" r="17" stroke="white" stroke-width="8"/><circle cx="164" cy="138" r="17" stroke="#095ccf" stroke-width="4"/></g>
+</g>
+</svg>

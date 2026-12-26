@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · R</title>
+<desc id="description">Rest your curved index finger on the open palm of your other hand.</desc>
+<metadata>SignMyWord · BSL R · Adapted from BSL letter R by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_R.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(0 0)">
+<path  d="M25 218 L65 180 C69 164 58 131 73 96 L76 71 Q78 57 90 62 Q103 68 100 100 L98 116 L178 40 Q196 23 207 42 L218 30 Q240 13 246 36 Q260 29 266 41 Q270 50 260 62 L250 74 Q272 76 254 100 L190 183 C166 216 148 225 123 238 L78 282 Q39 266 25 218Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M28 219 L67 180 Q69 194 88 200 L43 243Z M67 273 L117 223 Q149 204 181 171 L257 82 Q257 94 244 109 L185 187 Q160 218 122 236 L78 279Z M83 118 Q93 99 84 64 Q102 65 96 117Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M70 166 Q67 129 80 110 L78 158Z M121 102 L186 40 Q193 34 200 42 L153 78Z"/>
+<path fill="none" stroke-width="2.8" d="M207 42 L129 121 M246 36 L154 134 M250 74 L178 156 M65 180 Q67 192 82 199 M98 116 L95 128"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M169 65 L179 75 M207 57 L217 67 M226 69 L236 77 M222 107 L230 113 M75 100 L87 100"/>
+</g>
+<g id="dominant" transform="translate(116 104) rotate(3) scale(1)">
+<path  d="M250 96 L213 69 Q174 32 142 25 L69 0 Q49 -4 31 9 L5 33 Q-4 41 1 55 L18 99 C27 116 48 109 46 90 L38 59 L60 43 L95 61 Q81 70 87 87 Q75 96 84 110 Q83 124 101 136 Q125 151 170 152 L201 176 Q239 148 250 96Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M5 44 L29 91 Q35 100 43 93 Q43 111 20 99 L2 55Z M85 98 Q103 132 175 137 L215 164 L201 173 L169 150 Q124 151 101 134 Q83 121 85 98 M42 50 L59 35 L111 58 L95 61 L60 43 L38 59Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M15 32 L43 10 Q53 3 67 9 L110 27 L57 17Z"/>
+<path fill="none" stroke-width="2.8" d="M95 61 L128 78 M87 87 L110 99 Q120 106 132 94 M84 110 Q112 132 121 120 M41 76 L54 70 Q68 61 83 72 L86 80 M45 98 Q64 107 81 98"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M26 83 L37 80 L41 97 Q36 104 30 99Z M95 73 L110 78 L104 88 L92 83Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M14 49 L28 44 M45 16 L49 26 M169 61 L163 70"/>
+</g>
+<g id="contact" fill="none"><circle cx="126" cy="154" r="17" stroke="white" stroke-width="8"/><circle cx="126" cy="154" r="17" stroke="#095ccf" stroke-width="4"/></g>
+</g>
+</svg>

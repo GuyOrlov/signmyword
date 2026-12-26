@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · U</title>
+<desc id="description">Touch your little fingertip with the index finger of your other hand.</desc>
+<metadata>SignMyWord · BSL U · Adapted from BSL letter U by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_U.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(26 -5) rotate(0) scale(0.93)">
+<path  d="M92 295 L91 274 Q91 262 78 251 C63 238 60 225 53 207 L34 168 Q29 158 19 144 C8 127 18 115 31 121 Q47 127 63 157 C70 168 79 164 78 151 L63 67 C60 43 85 39 91 60 L108 138 Q110 145 112 137 L111 40 C111 15 139 14 140 38 L143 137 Q144 144 147 137 L160 57 C164 35 189 38 188 59 L178 147 Q177 156 182 149 L204 91 C212 71 235 80 230 99 L207 181 C202 206 201 221 189 246 Q182 259 182 269 L184 295 Q141 309 92 295Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M93 293 L93 269 Q93 258 78 247 Q66 236 55 206 L36 166 L20 141 Q16 135 18 130 Q34 149 53 175 Q64 193 77 218 Q88 239 107 249 Q125 258 152 247 C181 233 187 211 194 185 L228 93 L205 181 C199 209 199 223 187 246 Q179 259 180 271 L182 294 Q139 306 93 293Z M80 165 Q85 158 80 137 L67 61 L85 136 Q93 160 80 165 M113 47 L121 134 Q119 150 110 149 Q115 143 114 134Z M149 143 L163 59 L155 137 Q154 146 147 149Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M76 53 C81 50 87 54 87 63 L97 113 Q85 86 76 53 M126 29 Q132 27 134 38 L136 102 Q126 73 126 29 M174 49 Q183 49 181 64 L172 106Z M218 87 Q227 89 221 104 L205 139Z M88 185 Q121 164 158 185 Q131 183 115 204Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M74 86 Q80 82 89 83 M81 119 Q89 115 98 116 M120 62 Q127 60 133 62 M121 102 Q129 100 135 102 M164 80 L177 82 M159 116 Q166 116 172 119 M204 112 L217 117 M195 139 L208 144 M40 160 Q47 154 52 154 M97 166 Q143 149 180 171 M86 177 Q116 188 117 223 M131 185 Q161 177 178 187 M113 265 Q135 270 152 265"/>
+</g>
+<g id="dominant" transform="translate(227 80) rotate(11) scale(0.88)">
+<path  d="M207 103 Q195 92 186 75 Q178 59 159 52 Q145 41 131 43 Q122 34 107 35 L61 15 Q44 7 21 0 C0 -6 -7 15 10 24 L78 59 Q66 62 66 74 Q65 85 76 92 Q69 104 78 112 Q72 122 83 133 L105 152 Q117 161 143 162 L171 184 Q207 166 229 124Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M7 15 Q31 23 51 35 L89 54 L80 62 Q68 67 71 78 Q73 83 82 88 Q78 100 86 108 Q81 119 92 127 Q114 149 144 148 L189 171 L171 182 L144 160 Q121 161 106 150 L85 132 Q75 122 81 112 Q71 100 79 92 Q56 71 83 59 L11 22Z M84 77 Q103 87 119 76 Q114 89 95 89Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M25 6 Q60 15 103 38 Q66 28 25 6 M125 53 Q153 50 175 78 L196 103 Q165 76 125 53 M110 104 Q143 86 155 105 Q133 98 110 104"/>
+<path fill="none" stroke-width="2.8" d="M78 59 L107 71 M76 92 Q92 106 112 97 M78 112 Q92 125 105 124 M92 128 Q99 135 108 136 M87 66 Q82 80 97 84 L111 86"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M44 19 L41 27 M68 31 Q64 34 64 39 M110 43 L108 51 M130 51 L129 57 M155 60 L152 67 M166 117 Q163 131 151 136"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M9 8 Q11 3 18 5 L29 9 Q33 13 27 18 L12 13 Q8 12 9 8Z M93 70 L105 75 Q109 78 104 82 L94 80 Q90 78 93 70Z"/>
+</g>
+<g id="contact" fill="none"><circle cx="227" cy="80" r="17" stroke="white" stroke-width="8"/><circle cx="227" cy="80" r="17" stroke="#095ccf" stroke-width="4"/></g>
+</g>
+</svg>

@@ -536,9 +536,16 @@ async function rasterizeSignArtworkDataUrl(blob, { crop = false } = {}) {
 }
 
 async function signImageDataUrl(language, letter) {
-  const cacheKey = `${language}:${letter}:local-png-v4`;
+  const cacheKey = language + letter + SignHands.setting();
   if (signAssetCache.has(cacheKey)) return signAssetCache.get(cacheKey);
 
+  try {
+    const svg = await SignHands.vector(language, letter);
+    const png = await rasterizeSignArtworkDataUrl(SignHands.blob(svg));
+    if (signAssetCache.size >= 52) signAssetCache.clear();
+    signAssetCache.set(cacheKey, png);
+    return png;
+  } catch { /* Fall back to the original artwork below. */ }
   const config = LANGUAGES[language];
   let response;
 
@@ -746,6 +753,9 @@ async function renderShareCard() {
 
   el.shareCardTitle.textContent = `How to fingerspell “${word}” in ${config.name} (${config.label})`;
   if (el.shareCardSite) el.shareCardSite.textContent = SITE_LABEL;
+  document.querySelector('#share-card-credit').textContent = language === 'bsl'
+    ? 'Adapted from Coloringbuddymike · CC BY-SA 3.0 · signmyword.com/terms.html#artwork'
+    : 'Adapted from wpclipart.com · signmyword.com/terms.html#artwork';
   updateShareCardIcon();
   el.shareCardLetters.replaceChildren();
   el.shareCardLetters.className = 'share-card__letters';
@@ -1076,7 +1086,7 @@ function renderPracticeCard() {
   const config = LANGUAGES[state.lang];
   el.practicePanel.hidden = !practiceModeActive;
   if (el.practiceImage) {
-    el.practiceImage.src = config.file(letter);
+    SignHands.show(el.practiceImage, state.lang, letter);
     el.practiceImage.alt = `${config.name} fingerspelling handshape to identify`;
   }
   if (el.practiceAnswer) {
@@ -1124,6 +1134,7 @@ function classroomUrl() {
   const url = new URL('./classroom.html', window.location.href);
   url.searchParams.set('lang', state.lang);
   url.searchParams.set('words', state.word);
+  SignHands.link(url);
   return url.toString();
 }
 
@@ -1135,6 +1146,7 @@ async function copyEmbedCode() {
   const url = new URL(window.location.href);
   url.searchParams.set('lang', state.lang);
   url.searchParams.set('word', state.word);
+  SignHands.link(url);
   url.searchParams.set('embed', '1');
   const snippet = `<iframe src="${url.toString()}" title="SignMyWord fingerspelling for ${state.word}" loading="lazy" style="width:100%;max-width:900px;height:560px;border:0;border-radius:20px"></iframe>`;
 
@@ -1561,6 +1573,7 @@ function shareLink() {
   const url = new URL(SITE_URL);
   url.searchParams.set('lang', state.lang);
   url.searchParams.set('word', state.word);
+  SignHands.link(url);
   return url.toString();
 }
 
@@ -1568,6 +1581,7 @@ function updateUrl() {
   const url = new URL(window.location.href);
   url.searchParams.set('lang', state.lang);
   url.searchParams.set('word', state.word);
+  SignHands.link(url);
   history.replaceState({}, '', url);
 }
 
@@ -1580,10 +1594,9 @@ function renderLanguage() {
 
   const config = LANGUAGES[state.lang];
   el.outputLang.textContent = `${config.name} (${config.label})`;
-  el.sourceNote.innerHTML =
-    state.lang === 'asl'
-      ? 'ASL artwork is stored locally when available, with Wikimedia Commons as the source fallback. Open any sign for source information.'
-      : 'BSL artwork is stored locally when available, with Wikimedia Commons as the source fallback. Open any sign for source and licence information.';
+  el.sourceNote.innerHTML = 'Choose a hand to enlarge it, compare drawings or download a letter. <a href="./terms.html#artwork">Artwork credits and licences</a>';
+  syncHandControls();
+  document.querySelector('#word-svg').disabled = !letterCount(state.word);
 }
 
 function separatorCard(char) {
@@ -1605,30 +1618,17 @@ function letterCard(letter) {
 
   const imageBox = document.createElement('a');
   imageBox.className = 'letter-card__image';
-  imageBox.href = config.source(letter);
+  imageBox.href = SignHands.studio(state.lang, letter);
   imageBox.target = '_blank';
   imageBox.rel = 'noopener noreferrer';
-  imageBox.title = `Open Wikimedia source for ${config.label} letter ${letter}`;
+  imageBox.title = `Enlarge or download ${config.label} letter ${letter}`;
 
   const image = document.createElement('img');
-  image.src = config.file(letter);
+  SignHands.show(image, state.lang, letter);
   image.alt = `${config.name} fingerspelling for the letter ${letter}`;
   image.loading = 'lazy';
   image.decoding = 'async';
-  image.dataset.assetFallback = 'local';
-
-  if (state.lang === 'bsl') {
-    card.classList.add('letter-card--bsl');
-    image.classList.add('sign-image--cropped');
-
-    signImageDataUrl('bsl', letter)
-      .then((croppedSrc) => {
-        if (image.isConnected) image.src = croppedSrc;
-      })
-      .catch(() => {
-        // Keep the original Wikimedia image if trimming is unavailable.
-      });
-  }
+  if (state.lang === 'bsl') card.classList.add('letter-card--bsl');
 
   const fallback = document.createElement('span');
   fallback.className = 'letter-card__fallback';
@@ -1636,12 +1636,7 @@ function letterCard(letter) {
   fallback.textContent = `${letter} image unavailable`;
 
   image.addEventListener('error', () => {
-    if (image.dataset.assetFallback === 'local') {
-      image.dataset.assetFallback = 'remote';
-      image.src = config.remoteFile(letter);
-      return;
-    }
-
+    if (image.src !== config.remoteFile(letter) || !image.complete || image.naturalWidth) return;
     image.hidden = true;
     fallback.hidden = false;
   });
@@ -1874,7 +1869,7 @@ function loadFromUrl() {
   const blockedWord = isBlockedInput(rawWord);
   const word = blockedWord ? '' : cleanWord(rawWord);
 
-  if (LANGUAGES[lang]) state.lang = lang;
+  if (Object.hasOwn(LANGUAGES, lang)) state.lang = lang;
   if (word) state.word = word;
 
   el.input.value = state.word;
@@ -2018,6 +2013,18 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && !el.imageModal?.hidden) closeImageMaker();
 });
 
+const syncHandControls = SignHands.controls(document.querySelector('#hand-settings'), () => state.lang, render);
+const wordSvg = document.querySelector('#word-svg');
+wordSvg.addEventListener('click', async () => {
+  wordSvg.disabled = true;
+  try {
+    await SignHands.exportWord(state.lang, state.word);
+  } catch {
+    el.message.textContent = 'Could not download the SVG. Check your connection and try again.';
+  } finally {
+    wordSvg.disabled = !letterCount(state.word);
+  }
+});
 loadFromUrl();
 removeLiteralBackslashN();
 applyEmbedMode();

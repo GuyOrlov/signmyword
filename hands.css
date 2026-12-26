@@ -1,0 +1,38 @@
+.hand-tools,.hand-settings,.hand-palette,.hand-settings label{display:flex;align-items:center;flex-wrap:wrap}
+.hand-tools{margin:12px 0 16px;gap:10px;justify-content:space-between}
+.hand-settings{gap:4px 16px;font:600 16px/1.25 system-ui,sans-serif;color:#19304f}
+.hand-settings label{min-height:42px;gap:7px;cursor:pointer}
+.hand-settings input{width:20px;height:20px;accent-color:#095ccf;margin:0}
+.hand-settings [hidden],.hand-tools [hidden]{display:none!important}
+.hand-palette button{display:grid;place-items:center;cursor:pointer;padding:3px;width:42px;height:42px;background:white;border:2px solid transparent;border-radius:50%}
+.hand-palette button::before{content:"";width:100%;height:100%;background:var(--swatch);border-radius:50%;border:1px solid #19294340;box-sizing:border-box}
+.hand-palette button[aria-pressed=true],.hand-palette button:hover{border-color:#095ccf}
+.hand-tools :focus-visible{outline:3px solid #8340c9;outline-offset:2px}
+.hand-tools .hand-save{padding:10px 15px;min-height:44px;border:1px solid #aac5e6;border-radius:12px;background:white;color:#064fae;font:700 16px/1.2 system-ui,sans-serif;cursor:pointer}
+.hand-save:hover{background:#edf6ff}
+.hand-settings .hand-palette{flex-wrap:nowrap}
+.hand-save:disabled{opacity:.6;cursor:wait}
+.practice-mode .hand-save,.embed-mode .hand-tools{display:none}
+.hand-credit{font-size:15px;margin:14px 0;color:#445a76}
+#share-card-credit{font-size:19px;line-height:1.2}
+@media(max-width:520px){
+ .hand-tools{gap:8px}
+ .hand-settings{font-size:15px;gap:4px 12px;width:100%}
+ .hand-palette{width:100%;justify-content:space-between;max-width:310px}
+ .hand-palette button{width:clamp(36px,11vw,44px);height:clamp(36px,11vw,44px)}
+ .hand-settings label{min-height:38px}
+}
+@media print{.hand-tools{display:none!important}}
+@media(min-width:1060px){
+ .result-section #letter-output.letter-output--medium:has(>.letter-card:nth-child(5):last-child){grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ body:not(.embed-mode) .result-section .result-tools{display:flex!important;flex-wrap:wrap;gap:8px}
+ .result-section #copy-embed,.result-section #report-problem{display:none}
+ .result-tools #practice-mode,.result-tools #classroom-link{flex:1;min-height:44px;font-size:14px;text-align:center;display:flex;align-items:center;justify-content:center}
+ body:not(.embed-mode):not(.practice-mode) .result-section .source-note{display:block!important;font-size:14px}
+ .hand-tools .hand-save{width:100%}
+}
+
+.hand-reset{background:transparent;border:0;color:#095ccf;min-height:40px;padding:4px 6px;text-decoration:underline;text-underline-offset:3px;font:inherit;cursor:pointer}
+@media(max-width:410px){.hand-tools .hand-settings{column-gap:8px}.hand-reset{font-size:14px;padding:2px}}

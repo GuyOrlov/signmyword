@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · M</title>
+<desc id="description">Lay your index, middle and ring fingers together across your open palm.</desc>
+<metadata>SignMyWord · BSL M · Adapted from BSL letter M by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_M.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(0 0)">
+<path  d="M25 218 L65 180 C69 164 58 131 73 96 L76 71 Q78 57 90 62 Q103 68 100 100 L98 116 L178 40 Q196 23 207 42 L218 30 Q240 13 246 36 Q260 29 266 41 Q270 50 260 62 L250 74 Q272 76 254 100 L190 183 C166 216 148 225 123 238 L78 282 Q39 266 25 218Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M28 219 L67 180 Q69 194 88 200 L43 243Z M67 273 L117 223 Q149 204 181 171 L257 82 Q257 94 244 109 L185 187 Q160 218 122 236 L78 279Z M83 118 Q93 99 84 64 Q102 65 96 117Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M70 166 Q67 129 80 110 L78 158Z M121 102 L186 40 Q193 34 200 42 L153 78Z"/>
+<path fill="none" stroke-width="2.8" d="M207 42 L129 121 M246 36 L154 134 M250 74 L178 156 M65 180 Q67 192 82 199 M98 116 L95 128"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M169 65 L179 75 M207 57 L217 67 M226 69 L236 77 M222 107 L230 113 M75 100 L87 100"/>
+</g>
+<g id="dominant" transform="translate(103 106) rotate(7) scale(0.94)">
+<path  d="M274 100 L236 75 Q198 35 171 34 Q159 25 144 28 L53 -15 C39 -22 26 -11 31 2 L23 -2 C4 -9 -6 14 12 23 L26 30 C11 24 -1 45 18 55 L96 94 Q87 94 97 104 Q88 112 99 124 Q123 152 184 151 L228 174 Q258 145 274 100Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M95 86 Q130 134 183 137 L238 159 L227 172 L184 149 Q121 149 100 122 Q92 113 101 104 Q92 96 95 86 M202 56 Q167 36 147 37 L134 26 Q151 27 170 36Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M146 54 Q180 47 214 90 Q178 66 146 54"/>
+<path fill="none" stroke-width="2.8" d="M31 2 L136 51 M26 30 L124 77 M97 104 Q108 118 126 118 M96 83 L120 99"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M16 38 L30 40 L28 49 L13 45Z M38 -10 L55 -6 L51 4 L37 -2Z M7 7 Q11 2 25 8 L22 17 L8 13Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M62 32 L59 39 M88 43 L84 51 M175 54 L169 61 M224 91 L215 101"/>
+</g>
+
+</g>
+</svg>

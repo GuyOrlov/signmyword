@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · W</title>
+<desc id="description">Interlace the straight fingers of both hands and let the thumbs meet in front.</desc>
+<metadata>SignMyWord · BSL W · Adapted from BSL letter W by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_W.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(0 0) rotate(0) scale(1)">
+<path  d="M12 208 L80 167 Q92 137 120 123 L209 64 Q233 54 266 54 L290 54 Q312 53 309 72 Q310 88 275 91 L257 98 Q272 113 249 122 L232 134 Q245 148 220 160 L196 184 Q191 200 158 225 L77 293 Q32 268 12 208Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M15 209 L83 171 Q122 192 157 181 L196 164 L188 196 L77 290 Q30 258 15 209Z"/>
+<path fill="none" stroke-width="2.8" d="M257 98 L178 139 M232 134 L176 167 M276 91 L230 99 L158 141"/>
+<path fill="white" opacity=".28" stroke="none" d="M195 85 L237 62 L289 60Z"/>
+</g>
+<g id="dominant" transform="translate(0 0) rotate(0) scale(1)">
+<path  d="M401 219 L347 179 Q329 133 303 116 L216 57 L154 40 Q134 33 129 48 Q126 56 139 66 Q116 55 110 75 Q108 84 122 93 Q109 101 127 117 L170 147 L207 196 Q248 239 290 248 L345 293 Q389 273 401 219Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M121 108 L212 166 Q254 207 304 217 L367 274 L345 291 L292 246 Q249 237 209 194 L170 145Z"/>
+<path fill="none" stroke-width="2.8" d="M139 66 L193 86 L257 131 M122 93 L175 116 L229 156 M284 153 L307 172"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M136 46 L154 48 L152 60 L135 56Z M116 75 L135 77 L130 89 L117 84Z"/>
+<path  d="M129 128 Q188 79 246 69 L294 56 C316 50 324 72 305 82 L243 102 L172 145"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M143 130 L228 95 L310 74 L302 82 L243 100 L171 143Z"/>
+<path  d="M168 153 Q197 118 256 105 L300 90 Q326 87 317 107 L260 136 L204 175"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M184 160 L252 130 L318 100 L315 107 L259 134 L203 173Z"/>
+<path  d="M256 201 L196 177 Q174 169 168 182 Q164 195 180 202 L216 224"/>
+<path  d="M105 210 Q143 207 162 196 L218 169 C242 157 251 182 230 193 L156 235"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M219 176 L235 173 L234 184 L223 191Z M290 65 L305 61 L310 71 L295 77Z M295 98 L311 94 L311 103 L300 110Z"/>
+</g>
+
+</g>
+</svg>

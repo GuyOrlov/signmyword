@@ -54,18 +54,9 @@ function classroomItems() {
 function classroomImage(letter) {
   const config = CLASSROOM_LANGUAGES[classroomLanguage];
   const image = document.createElement('img');
-  image.src = config.local(letter);
+  SignHands.show(image,classroomLanguage,letter);
   image.alt = `${config.name} fingerspelling for ${letter}`;
   image.loading = 'eager';
-  image.dataset.source = 'local';
-
-  image.addEventListener('error', () => {
-    if (image.dataset.source === 'local') {
-      image.dataset.source = 'remote';
-      image.src = config.remote(letter);
-    }
-  });
-
   return image;
 }
 
@@ -110,7 +101,12 @@ function renderAlphabetPoster() {
   return section;
 }
 
+const syncHands = SignHands.controls(document.querySelector('#hand-settings'), () => classroomLanguage, renderClassroom);
 function renderClassroom() {
+  syncHands();
+  document.querySelector('#print-credit').textContent = classroomLanguage === 'bsl'
+    ? 'Adapted from Coloringbuddymike · CC BY-SA 3.0 · signmyword.com/terms.html#artwork'
+    : 'Adapted from wpclipart.com · signmyword.com/terms.html#artwork';
   const allItems = classroomLines(wordsInput.value);
   const blockedCount = allItems.filter(isBlockedClassroomInput).length;
   const items = classroomItems();
@@ -147,7 +143,7 @@ const params = new URLSearchParams(window.location.search);
 const initialLanguage = params.get('lang');
 const initialWords = params.get('words');
 
-if (CLASSROOM_LANGUAGES[initialLanguage]) classroomLanguage = initialLanguage;
+if (Object.hasOwn(CLASSROOM_LANGUAGES,initialLanguage)) classroomLanguage = initialLanguage;
 if (initialWords) wordsInput.value = cleanClassroomText(initialWords);
 
 languageButtons.forEach((button) => {
@@ -156,7 +152,20 @@ languageButtons.forEach((button) => {
 
 generate.addEventListener('click', renderClassroom);
 classroomTemplate?.addEventListener('change', renderClassroom);
-printButton.addEventListener('click', () => window.print());
+printButton.addEventListener('click', async () => {
+  printButton.disabled = true;
+  try {
+    await Promise.all([...preview.querySelectorAll('img')].map(async image => {
+      await image.handReady;
+      await image.decode();
+    }));
+    window.print();
+  } catch {
+    classroomStatus.textContent = 'A hand image could not load. Please try again before printing.';
+  } finally {
+    printButton.disabled = false;
+  }
+});
 quiz.addEventListener('change', () => {
   document.body.classList.toggle('quiz-mode', quiz.checked);
 });

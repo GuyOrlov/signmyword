@@ -123,6 +123,8 @@
     gtag('js', new Date());
     gtag('config', 'G-HZX7FJNJ1Y');
   </script>
+  <link rel="stylesheet" href="./hands.css?v=1">
+  <script defer src="./hands.js?v=1"></script>
 </head>
 <body>
   <a class="skip-link" href="#word-input">Skip to fingerspelling tool</a>
@@ -193,6 +195,7 @@
         <span id="output-meta">HELLO · 5 letters</span>
       </div>
 
+      <div class="hand-tools"><div class="hand-settings" id="hand-settings"></div><button class="hand-save" id="word-svg" type="button">Download SVG</button></div>
       <div class="letter-output" id="letter-output" aria-live="polite" aria-label="Fingerspelling sequence"></div>
       <p class="mobile-output-meta" id="mobile-output-meta">British Sign Language (BSL) · 5 letters</p>
       <p class="source-note" id="source-note"></p>
@@ -360,7 +363,7 @@
       <div class="share-card__footer">
         <div class="share-card__footer-copy">
           <strong id="share-card-site">signmyword.com</strong>
-          <span>Type a word. See the signs. Share your own.</span>
+          <span id="share-card-credit"></span>
         </div>
         <div class="share-card__qr" id="share-card-qr" aria-hidden="true"></div>
       </div>
@@ -369,6 +372,6 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
   <script src="./blocked-words.js" defer></script>
-  <script src="./app.js?v=20261004-1925" defer></script>
+  <script src="./app.js?v=colour-1" defer></script>
 </body>
 </html>

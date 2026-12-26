@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · D</title>
+<desc id="description">Hold one index finger upright. Touch it at the top and lower down with your other index finger and thumb to form a D.</desc>
+<metadata>SignMyWord · BSL D · Adapted from BSL letter D by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_D.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(0 0) rotate(0) scale(1)">
+<path  d="M47 286 L65 236 Q51 178 78 153 L94 145 L101 50 C102 22 134 23 133 50 L132 153 Q160 146 166 168 Q188 173 181 196 Q187 214 164 234 L142 259 L132 303 Q85 306 47 286Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M50 285 L68 237 Q59 190 70 172 L83 212 Q90 250 127 246 L163 232 L139 258 L130 301 Q77 301 50 285 M104 49 L111 141 L97 149Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M114 39 Q128 33 126 53 L122 119Z"/>
+<path fill="none" stroke-width="2.8" d="M94 145 Q90 172 106 190 L127 201 Q140 202 142 189 Q144 176 125 170 L120 151 M132 153 Q111 155 125 170 M166 168 Q133 158 143 181 L163 193 Q171 197 181 190 M107 190 Q93 186 91 203 L103 221 Q109 230 125 222 L145 201 Q161 196 164 193"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M120 182 Q128 176 138 186 L134 195 L121 190Z M147 173 L159 175 L157 185 L147 181Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M110 72 L125 73 M108 107 L124 108 M76 175 L81 194 M83 253 Q107 262 118 257"/>
+</g>
+<g id="dominant" transform="translate(124 32) rotate(0) scale(1)">
+<path  d="M224 154 Q201 133 196 106 Q185 66 158 48 L112 12 Q100 4 80 3 L22 0 C0 -1 -6 25 15 30 L78 38 L108 66 Q85 67 82 90 Q75 99 83 111 Q89 120 106 125 L81 144 L24 142 C0 140 -9 166 14 173 L87 185 Q108 188 123 183 Q143 182 174 219 Q211 199 224 154Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M8 160 L82 174 Q113 178 132 164 Q179 170 199 198 L174 216 Q144 179 124 181 Q102 187 86 183 L14 171Z M9 20 L82 28 L115 63 L107 66 L77 40 L14 28Z M85 92 Q101 108 133 94 L111 125 Q81 118 85 92"/>
+<path fill="white" opacity=".28" stroke="none" d="M26 5 L95 10 Q110 13 135 40 L91 20Z M26 149 L83 149 L57 157Z"/>
+<path fill="none" stroke-width="2.8" d="M108 66 L128 82 Q143 95 130 110 L106 125 M82 90 Q98 74 117 100 Q124 115 102 120 M104 129 Q123 133 139 126"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M10 9 L29 9 L27 22 L10 20Z M14 152 L30 151 L29 164 L12 163Z M93 95 L104 98 L100 109 L89 104Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M54 10 L53 21 M57 150 L55 162 M151 100 Q164 104 166 123"/>
+</g>
+<g id="contact" fill="none"><circle cx="127" cy="48" r="17" stroke="white" stroke-width="8"/><circle cx="127" cy="48" r="17" stroke="#095ccf" stroke-width="4"/></g>
+</g>
+</svg>
