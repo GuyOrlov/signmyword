@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="title description">
+<title id="title">BSL fingerspelling · B</title>
+<desc id="description">Form a circle with each thumb and index finger. Bring the two circles together.</desc>
+<metadata>SignMyWord · BSL B · Review illustration. Adapted from BSL letter B by Coloringbuddymike, https://commons.wikimedia.org/wiki/File:BSL_letter_B.svg · Redrawn outlines, colours and teaching cues. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/</metadata>
+<g id="hands" stroke="#192943" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" fill="#e9a173">
+<g id="support" transform="translate(0 0)">
+<path fill-rule="evenodd" d="M15 205 L42 149 Q50 124 64 111 L102 82 Q112 75 124 75 L154 75 Q165 75 174 82 L200 105 Q211 114 211 129 Q212 140 209 145 Q214 155 202 168 L172 200 Q164 210 146 214 L103 227 Q90 234 79 253 Q41 242 15 205Z M116 154 Q115 171 131 174 L147 176 Q157 176 164 168 L186 145 Q182 136 170 126 L156 115 Q150 110 144 115 L123 134 Q117 140 116 154Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M18 205 Q43 221 68 213 Q88 205 117 201 L149 195 Q166 191 177 179 L206 151 Q207 160 199 168 L168 201 Q160 210 132 216 L103 225 Q90 230 78 250 Q46 240 18 205 M91 140 Q103 119 123 110 L145 104 L125 125 Q110 137 113 159 L116 170 Q95 164 91 140 M173 109 Q187 125 208 127 Q210 147 186 137Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M48 151 Q56 123 83 107 L108 89 Q118 80 130 81 L155 81 Q164 81 171 88 Q135 83 115 96 L73 125Z M159 202 Q173 188 196 171 Q174 197 159 202"/>
+<path fill="none" stroke-width="2.8" d="M186 145 Q195 141 209 145 M114 159 Q107 148 109 131 L119 116 L143 100 M110 150 Q98 146 96 134 Q94 121 105 112 L127 97 M97 132 Q86 128 87 119 Q87 109 102 100 L114 94 M104 226 Q88 227 78 231"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M187 109 Q191 104 199 112 Q207 120 203 126 L195 125 Q187 119 187 109Z M191 153 Q195 148 201 152 Q205 158 196 167 Q190 172 184 167 Q181 163 191 153Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M159 91 L157 100 M136 185 Q148 188 155 187 M66 166 Q74 157 85 154"/>
+</g>
+<g id="dominant" transform="translate(420 0) scale(-1 1)">
+<path fill-rule="evenodd" d="M15 205 L42 149 Q50 124 64 111 L102 82 Q112 75 124 75 L154 75 Q165 75 174 82 L200 105 Q211 114 211 129 Q212 140 209 145 Q214 155 202 168 L172 200 Q164 210 146 214 L103 227 Q90 234 79 253 Q41 242 15 205Z M116 154 Q115 171 131 174 L147 176 Q157 176 164 168 L186 145 Q182 136 170 126 L156 115 Q150 110 144 115 L123 134 Q117 140 116 154Z"/>
+<path fill="#592035" opacity=".17" stroke="none" d="M18 205 Q43 221 68 213 Q88 205 117 201 L149 195 Q166 191 177 179 L206 151 Q207 160 199 168 L168 201 Q160 210 132 216 L103 225 Q90 230 78 250 Q46 240 18 205 M91 140 Q103 119 123 110 L145 104 L125 125 Q110 137 113 159 L116 170 Q95 164 91 140 M173 109 Q187 125 208 127 Q210 147 186 137Z"/>
+<path fill="white" opacity=".28" stroke="none" d="M48 151 Q56 123 83 107 L108 89 Q118 80 130 81 L155 81 Q164 81 171 88 Q135 83 115 96 L73 125Z M159 202 Q173 188 196 171 Q174 197 159 202"/>
+<path fill="none" stroke-width="2.8" d="M186 145 Q195 141 209 145 M114 159 Q107 148 109 131 L119 116 L143 100 M110 150 Q98 146 96 134 Q94 121 105 112 L127 97 M97 132 Q86 128 87 119 Q87 109 102 100 L114 94 M104 226 Q88 227 78 231"/>
+<path fill="white" fill-opacity=".4" stroke-width="1.8" stroke-opacity=".65" d="M187 109 Q191 104 199 112 Q207 120 203 126 L195 125 Q187 119 187 109Z M191 153 Q195 148 201 152 Q205 158 196 167 Q190 172 184 167 Q181 163 191 153Z"/>
+<path fill="none" stroke-width="2.3" opacity=".56" d="M159 91 L157 100 M136 185 Q148 188 155 187 M66 166 Q74 157 85 154"/>
+</g>
+<g id="contact" fill="none"><circle cx="210" cy="144" r="17" stroke="white" stroke-width="8"/><circle cx="210" cy="144" r="17" stroke="#095ccf" stroke-width="4"/></g>
+</g>
+</svg>
